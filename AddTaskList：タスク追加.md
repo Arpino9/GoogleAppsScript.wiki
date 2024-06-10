@@ -1,7 +1,7 @@
 # タスク追加
 
 ## 該当ソース
-<a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/AddTaskList.js">AddTaskList</a>
+<a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/AddTaskList.js">AddTaskList.js</a>
 
 ## 概要
 <p>Google Apps Script(以下「GAS」と表記)で作成した、タスクの追加スクリプトです。<br>
