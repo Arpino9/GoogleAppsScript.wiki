@@ -1,4 +1,4 @@
-# 勤怠登録
+# SheduleWorkPlan：勤怠登録
 
 ## 該当ソース
 <a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/SheduleWorkPlan.js">SheduleWorkPlan.js</a>
