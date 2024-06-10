@@ -13,5 +13,5 @@ GASはスクリプトの実行時間が6分を超過すると、自動的に処�
 1. 以下を参考に、GASのスクリプトを設定してください。<br>
 <a href="https://www.astina.co/media/1137/">https://www.astina.co/media/1137/</a>
 
-2. 「deleteAddress変数にアドレスを登録します。<br>
+2. deleteAddress変数にアドレスを登録します。<br>
 ![image](https://github.com/Arpino9/GoogleAppsScript/assets/77906739/e7573362-1c1e-445d-b3aa-3650ea28cba4)
