@@ -1,4 +1,8 @@
 # Googleカレンダータスク取得(旧)
+
+## 該当ソース
+<a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/GetTasks_old.js">GetTasks_old.js</a>
+
 ## 概要
 <p>Google Apps Script(以下「GAS」と表記)で作成した、Googleカレンダーから一定期間内のタスクを取得するスクリプトです。<br>
 使用用途としては、Googleタスクで資格試験の問題の解答状況を管理している場合などに、<br>
@@ -17,7 +21,6 @@
 対象とするリストを新規に作る場合は、一番下の[新しいリストを作成]を押下してリストを作成してください。<br>
 ![image](https://user-images.githubusercontent.com/77906739/231606334-9ef6be79-6c5e-4c9f-a690-a3add690ed42.png)
 
-
 ### 2.SpreadSheet側
 以下のSpreadSheetをご自身のマイドライブにコピーしてください。<br>
 ここで設定されたシートに、指定期間内のタスクが自動で書き出されます。<br>
@@ -28,8 +31,8 @@
 <p>3-1. 以下を参考に、GASのスクリプトを設定してください。<br>
 <a href="https://www.astina.co/media/1137/">https://www.astina.co/media/1137/</a></p>
 
-3-2. 取得する期間、SpreadSheetのシート名、シートIDを設定します。
-![image](https://user-images.githubusercontent.com/77906739/231603432-b5242567-2994-4564-8829-d022812dabe9.png)
+3-2. 取得する期間、SpreadSheetのシート名、シートIDなどを設定します。
+![image](https://github.com/Arpino9/GoogleAppsScript/assets/77906739/5c2e23d1-ceee-476b-be16-d96aeb7cd5f2)
 
 3-3. 取得対象のリストを定義します。以下はパターンマッチングを利用した例で、リスト名は「基本情報_H13春_午前」のように命名できます。
 ![image](https://user-images.githubusercontent.com/77906739/231603733-e54977c9-589c-49e4-8085-a2b30ab09f21.png)
