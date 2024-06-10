@@ -10,7 +10,7 @@
 そのため、別途SpreadSheetの準備が必要となります。</p>
 
 <p>タスクの追加にはAddTaskListを使うと便利です。<br>
-<a href="https://github.com/Arpino9/AddTaskList">https://github.com/Arpino9/AddTaskList</a></p>
+<a href="https://github.com/Arpino9/GoogleAppsScript/wiki/AddTaskList%EF%BC%9A%E3%82%BF%E3%82%B9%E3%82%AF%E8%BF%BD%E5%8A%A0">https://github.com/Arpino9/AddTaskList</a></p>
 
 ## 使い方
 ### 1. Google ToDoリスト
