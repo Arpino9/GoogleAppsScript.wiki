@@ -13,10 +13,7 @@
 ## 使い方
 
 ### 1.GAS側
-<p>1-1. 以下を参考に、GASのスクリプトを設定してください。<br>
-<a href="https://www.astina.co/media/1137/">https://www.astina.co/media/1137/</a></p>
-
-1-2. 「3.ラベルとアドレスの紐づけ」以下にあるsortInfo変数にラベル名とアドレスを登録します。
+<p>1-1. 「3.ラベルとアドレスの紐づけ」以下にあるsortInfo変数にラベル名とアドレスを登録します。
 ![image](https://user-images.githubusercontent.com/77906739/231488906-aea555f1-3029-4600-8cf3-e56f1cb84773.png)
 
 ### 2.Gmail側
