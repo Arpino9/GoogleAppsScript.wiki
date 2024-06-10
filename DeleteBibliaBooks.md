@@ -3,7 +3,8 @@
 <a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/DeleteBibliaBooks.js">DeleteBibliaBooks.js</a>
 
 ## 概要
-<p>BibliaWriterの一覧リセット用。</p>
+<p>BibliaWriterの一覧リセット用。スプレッドシートおよびGoogleカレンダーから、全ての読了情報を一括削除します。<br>
+エラーになる場合は、再度実行してみてください。</p>
 
 ## 使い方
 <p>1. 以下を参考に、GASのスクリプトを設定してください。<br>
