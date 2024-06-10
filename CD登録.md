@@ -1,4 +1,4 @@
-# CD登録
+# CDReport：CD登録
 
 ## 該当ソース
 <a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/CDReport.js">CDReport.js</a>
