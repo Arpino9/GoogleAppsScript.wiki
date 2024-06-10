@@ -1,4 +1,4 @@
-# Googleカレンダータスク取得(旧)
+# GetTasks_old：Googleカレンダータスク取得(旧)
 
 ## 該当ソース
 <a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/GetTasks_old.js">GetTasks_old.js</a>
