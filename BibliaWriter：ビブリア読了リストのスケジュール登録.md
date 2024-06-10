@@ -14,3 +14,6 @@
 ![image](https://github.com/Arpino9/GoogleAppsScript/assets/77906739/f2e8ff51-1e95-4e91-9764-65faaea62750)
 
 <p>※CSVのフォルダIDは、CSVが格納されたフォルダのURLの「https://drive.google.com/drive/folders/」以降の文字列です。</p>
+
+<p>※スプレッドシートのIDの確認方法は、スプレッドシートURLを参照してください。<br>
+https://docs.google.com/spreadsheets/d/スプレッドシートID/edit#gid=シートID</p>
