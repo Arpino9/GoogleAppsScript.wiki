@@ -16,6 +16,6 @@
 
 ![image](https://github.com/Arpino9/GoogleAppsScript/assets/77906739/4ae93114-0f38-40e2-9b54-4d42459625e9)
 
-<p>3. スプレッドシートをマイドライブに保存して、CD情報を登録してください。</p>
+<p>2. スプレッドシートをマイドライブに保存して、CD情報を登録してください。</p>
 
 ![image](https://github.com/Arpino9/GoogleAppsScript/assets/77906739/6cadfcf0-1589-4812-a852-811684935aa6)
