@@ -1,4 +1,4 @@
-# メール自動削除
+# DeleteUnnecessaryGmails：Gmail自動削除(不要な新着メール)
 
 ## 対象ソース
 <a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/DeleteUnnecessaryGmails.js">DeleteUnnecessaryGmails.js</a>
