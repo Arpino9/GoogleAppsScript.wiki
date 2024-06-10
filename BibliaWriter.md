@@ -1,4 +1,4 @@
-# ビブリア読了リストのスケジュール登録
+# BibliaWriter：ビブリア読了リストのスケジュール登録
 ## 該当ソース
 <a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/BibliaWriter.js">BibliaWriter.js</a>
 
