@@ -1,4 +1,7 @@
 # Gmail自動削除
+## 該当ソース
+<a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/DeleteOldGmail.js">DeleteOldGmail.js</a>
+
 ## 概要
 <p>その名の通り、一定期間が過ぎた古いメールを削除するスクリプトです。<br>
 デフォルトでは、スター・重要マーク付きのメールは削除対象から外すようにしています。<br>
