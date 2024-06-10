@@ -1,4 +1,4 @@
-# Gmail自動削除
+# DeleteOldGmail：Gmail自動削除(一定期間より前のメール)
 ## 該当ソース
 <a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/DeleteOldGmail.js">DeleteOldGmail.js</a>
 
