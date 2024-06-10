@@ -1,7 +1,7 @@
 # メール自動削除
 
 ## 対象ソース
-<a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/DeleteUnnecessaryGmails.js">DeleteUnnecessaryGmails</a>
+<a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/DeleteUnnecessaryGmails.js">DeleteUnnecessaryGmails.js</a>
 
 ## 概要
 <p>Google Apps Script(以下「GAS」と表記)で作成した、Gmailのメール自動削除のスクリプトです。<br>
