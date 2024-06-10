@@ -9,6 +9,8 @@
 1年前に正解した問題(タスクが完了になった問題)を解き直すためにSpreadSheetに自動で書き出すことが可能です。<br>
 そのため、別途SpreadSheetの準備が必要となります。</p>
 
+<p><a href="https://github.com/Arpino9/GoogleAppsScript/wiki/UpdateIPAList">改良型はこちら</a></p>
+
 <p>タスクの追加にはAddTaskListを使うと便利です。<br>
 <a href="https://github.com/Arpino9/GoogleAppsScript/wiki/AddTaskList%EF%BC%9A%E3%82%BF%E3%82%B9%E3%82%AF%E8%BF%BD%E5%8A%A0">AddTaskList</a></p>
 
