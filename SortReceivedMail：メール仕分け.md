@@ -1,4 +1,8 @@
 # メール仕分け
+
+## 該当ソース
+<a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/SortReceivedMail.js">SortReceivedMail.js</a>
+
 ## 概要
 <p>Google Apps Script(以下「GAS」と表記)で作成した、Gmailのラベル自動仕分け機能のスクリプトです。<br>
 外部でのSpreadSheet読み込みなどは行っていないため、設定行を編集するだけで使えます。<br>
