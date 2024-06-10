@@ -28,11 +28,8 @@
 <a href="https://docs.google.com/spreadsheets/d/1mIjaqf6hxt36ZsgNECdsshy7cOX1sCf9Qy4TCQ8XoAU/edit?usp=sharing">タスク一覧</a>
 
 ### 3.GAS側
-<p>3-1. 以下を参考に、GASのスクリプトを設定してください。<br>
-<a href="https://www.astina.co/media/1137/">https://www.astina.co/media/1137/</a></p>
-
-3-2. 取得する期間、SpreadSheetのシート名、シートIDなどを設定します。
+<p>3-1. 取得する期間、SpreadSheetのシート名、シートIDなどを設定します。
 ![image](https://github.com/Arpino9/GoogleAppsScript/assets/77906739/5c2e23d1-ceee-476b-be16-d96aeb7cd5f2)
 
-3-3. 取得対象のリストを定義します。以下はパターンマッチングを利用した例で、リスト名は「基本情報_H13春_午前」のように命名できます。
+3-2. 取得対象のリストを定義します。以下はパターンマッチングを利用した例で、リスト名は「基本情報_H13春_午前」のように命名できます。
 ![image](https://user-images.githubusercontent.com/77906739/231603733-e54977c9-589c-49e4-8085-a2b30ab09f21.png)
