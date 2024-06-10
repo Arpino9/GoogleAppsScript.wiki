@@ -7,9 +7,6 @@
 エラーになる場合は、再度実行してみてください。</p>
 
 ## 使い方
-<p>1. 以下を参考に、GASのスクリプトを設定してください。<br>
-<a href="https://www.astina.co/media/1137/">https://www.astina.co/media/1137/</a></p>
-
-2.スプレッドシートIDを設定します。
+<p>1.スプレッドシートIDを設定してください。
 
 ![image](https://github.com/Arpino9/GoogleAppsScript/assets/77906739/11ac64e0-01bd-4948-8441-ec93c7fddf77)
