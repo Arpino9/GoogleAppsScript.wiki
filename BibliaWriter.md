@@ -6,10 +6,7 @@
 <p>読書管理ビブリアの出力された本情報(読了リストのみ)をGoogleカレンダーに登録します。</p>
 
 ## 使い方
-<p>1. 以下を参考に、GASのスクリプトを設定してください。<br>
-<a href="https://www.astina.co/media/1137/">https://www.astina.co/media/1137/</a></p>
-
-<p>2.CSVのフォルダIDとSpreadsheetのシートIDを設定してください。</p>
+<p>1.CSVのフォルダIDとSpreadsheetのシートIDを設定してください。</p>
 
 ![image](https://github.com/Arpino9/GoogleAppsScript/assets/77906739/f2e8ff51-1e95-4e91-9764-65faaea62750)
 
