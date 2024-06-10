@@ -4,7 +4,7 @@
 <a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/UpdateIPAList.js">UpdateIPAList.js</a>
 
 ## 概要
-<p>IPA試験の問題の回答結果をカレンダーに自動登録します。<br>
+<p>IPA試験の問題の回答結果を読み込み、特定の期間が過ぎた問題を復習用としてリストアップします。<br>
 <a href="https://github.com/Arpino9/GoogleAppsScript/wiki/GetTasks_old">GetTasks</a>の改良型です。</p>
 
 ## 使い方
