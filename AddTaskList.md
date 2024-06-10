@@ -24,11 +24,8 @@
 忘れかけた頃にGetTasksを使って再度復習すれば、より定着率が上がります。</p>
 
 ## 使い方
-<p>1. 以下を参考に、GASのスクリプトを設定してください。<br>
-<a href="https://www.astina.co/media/1137/">https://www.astina.co/media/1137/</a></p>
-
-2. GASの設定項目から、リスト名とタスク数を設定してください。
+<p>1. GASの設定項目から、リスト名とタスク数を設定してください。
 ![image](https://user-images.githubusercontent.com/77906739/231630141-c1440a4e-e274-4e89-9652-77de7e3cf166.png)
 
-3. 必要に応じて、タスクのタイトルを設定してください(備考欄も設定可能です)。
+2. 必要に応じて、タスクのタイトルを設定してください(備考欄も設定可能です)。
 ![image](https://user-images.githubusercontent.com/77906739/231628792-c1e084e9-91f3-49d7-9396-009032482261.png)
