@@ -1,4 +1,4 @@
-# UpdateIPAList：IPAの問題の回答情報登録
+# UpdateIPAList：IPAの問題の復習用
 
 ## 該当ソース
 <a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/UpdateIPAList.js">UpdateIPAList.js</a>
