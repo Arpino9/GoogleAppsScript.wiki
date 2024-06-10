@@ -1,4 +1,4 @@
-# メール仕分け
+# SortReceivedMail：メール仕分け
 
 ## 該当ソース
 <a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/SortReceivedMail.js">SortReceivedMail.js</a>
