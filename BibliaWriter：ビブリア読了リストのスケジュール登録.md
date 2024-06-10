@@ -9,5 +9,8 @@
 <p>1. 以下を参考に、GASのスクリプトを設定してください。<br>
 <a href="https://www.astina.co/media/1137/">https://www.astina.co/media/1137/</a></p>
 
-2.CSVのフォルダIDとSpreadsheetのシートIDを設定してください。
-![image](https://github.com/Arpino9/GoogleAppsScript/assets/77906739/2099f2ac-974b-4efc-9ed4-e4fbbc72d80f)
+<p>2.CSVのフォルダIDとSpreadsheetのシートIDを設定してください。</p>
+
+![image](https://github.com/Arpino9/GoogleAppsScript/assets/77906739/f2e8ff51-1e95-4e91-9764-65faaea62750)
+
+<p>※CSVのフォルダIDは、CSVが格納されたフォルダのURLの「https://drive.google.com/drive/folders/」以降の文字列です。</p>
