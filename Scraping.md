@@ -9,5 +9,6 @@
 タスク一覧のスプレッドシートと紐付けるのがオススメです(高度情報は<s>めんどいので</s>未対応)</p>
 
 ## 使い方
-<p>1. GASの設定項目から、スプレッドシートIDと問題のURLを設定してください。
+<p>1. GASの設定項目から、スプレッドシートIDと問題のURLを設定してください。</p>
+
 ![image](https://github.com/Arpino9/GoogleAppsScript/assets/77906739/e5685fb7-c3a2-4e32-8391-1b60f4bdfff4)
