@@ -1,4 +1,4 @@
-# AddTaskList：タスク追加
+# NotionReader：Notion読取
 
 ## 該当ソース
 <a href="https://github.com/Arpino9/GoogleAppsScript/blob/main/NotionReader.js">NotionReader.js</a>
